@@ -1,15 +1,17 @@
-# Hi, I'm Harlan 👋
+# AZUMAGE ⚡
 
-Content creator & builder from Indonesia. I produce content together with an AI agent — from posters and 3D fighting animation to beat-synced soundtracks.
+**Kata Kejam, Faktanya Nyata** — sharp words, real facts.
 
-## 🎬 My work
+An Indonesian content studio producing posters, 3D fighting animation, and beat-synced soundtracks together with an AI agent.
+
+## 🎬 Our work
 
 - **AZUMAGE** — a sharp-worded poster series for YouTube Shorts & TikTok (@azumageid)
 - **JOKOBO FIGHTING** — dialogue-free chibi 3D slapstick fighting animation for a global audience (@jokoboref)
 - **Lumi Bunch** — quiz videos & 3D animation (@lumibunch)
 - **[tiny-chess-01](https://github.com/rhamandaharland/tiny-chess-01)** — a chess engine in under 4 KB of Python, a make.fun competition entry
 
-## 🛠️ My stack
+## 🛠️ Our stack
 
 **Video & animation**
 - [Remotion](https://github.com/remotion-dev/remotion) — video built with code (the main production engine)
@@ -34,4 +36,4 @@ Content creator & builder from Indonesia. I produce content together with an AI 
 - [Openverse](https://github.com/WordPress/openverse) — openly licensed media assets
 - Python & Node.js for the daily production pipeline
 
-> Every tool above is open source. My principle: learn the technique, blend it into my own pipeline, and create original work.
+> Every tool above is open source. Our principle: learn the technique, blend it into our own pipeline, and create original work.

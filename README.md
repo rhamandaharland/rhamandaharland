@@ -1,37 +1,37 @@
-# Halo, gw Harlan 👋
+# Hi, I'm Harlan 👋
 
-Content creator & builder dari Indonesia. Gw produksi konten bareng agen AI — dari poster, animasi pertarungan 3D, sampai soundtrack yang disinkronkan ke beat.
+Content creator & builder from Indonesia. I produce content together with an AI agent — from posters and 3D fighting animation to beat-synced soundtracks.
 
-## 🎬 Karya gw
+## 🎬 My work
 
-- **AZUMAGE** — seri poster kata-kata tajam buat YouTube Shorts & TikTok (@azumageid)
-- **JOKOBO FIGHTING** — animasi pertarungan slapstick chibi 3D tanpa dialog, buat penonton global (@jokoboref)
-- **Lumi Bunch** — video kuis & animasi 3D (@lumibunch)
-- **[tiny-chess-01](https://github.com/rhamandaharland/tiny-chess-01)** — engine catur < 4 KB Python, entri kompetisi make.fun
+- **AZUMAGE** — a sharp-worded poster series for YouTube Shorts & TikTok (@azumageid)
+- **JOKOBO FIGHTING** — dialogue-free chibi 3D slapstick fighting animation for a global audience (@jokoboref)
+- **Lumi Bunch** — quiz videos & 3D animation (@lumibunch)
+- **[tiny-chess-01](https://github.com/rhamandaharland/tiny-chess-01)** — a chess engine in under 4 KB of Python, a make.fun competition entry
 
-## 🛠️ Stack yang gw pakai
+## 🛠️ My stack
 
-**Video & animasi**
-- [Remotion](https://github.com/remotion-dev/remotion) — video dari kode (mesin utama produksi)
-- [FFmpeg](https://github.com/FFmpeg/FFmpeg) — olah, konversi & ekspor video/audio
-- [GSAP](https://github.com/greensock/GSAP) — kontrol gerakan & easing animasi
-- [Lottie](https://github.com/airbnb/lottie-web) + [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill) — animasi ringan & tempo gerak
-- [Blender](https://github.com/blender/blender) — karakter & animasi 3D
+**Video & animation**
+- [Remotion](https://github.com/remotion-dev/remotion) — video built with code (the main production engine)
+- [FFmpeg](https://github.com/FFmpeg/FFmpeg) — video/audio processing, conversion & export
+- [GSAP](https://github.com/greensock/GSAP) — motion control & animation easing
+- [Lottie](https://github.com/airbnb/lottie-web) + [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill) — lightweight animation & motion tempo
+- [Blender](https://github.com/blender/blender) — 3D characters & animation
 
-**3D & efek (cadangan produksi)**
-- [Three.js](https://github.com/mrdoob/three.js) — ruang 3D & kamera
-- [React Three Rapier](https://github.com/pmndrs/react-three-rapier) — simulasi fisika (tabrakan, benda jatuh)
-- [React Postprocessing](https://github.com/pmndrs/react-postprocessing) — efek cahaya & blur
-- [Three Quarks](https://github.com/Alchemist0823/three.quarks) — partikel, asap, percikan api
-- [Tweakpane](https://github.com/cocopon/tweakpane) — atur parameter real-time
+**3D & effects (production reserve)**
+- [Three.js](https://github.com/mrdoob/three.js) — 3D scenes & cameras
+- [React Three Rapier](https://github.com/pmndrs/react-three-rapier) — physics simulation (collisions, falling objects)
+- [React Postprocessing](https://github.com/pmndrs/react-postprocessing) — glow & blur effects
+- [Three Quarks](https://github.com/Alchemist0823/three.quarks) — particles, smoke, sparks
+- [Tweakpane](https://github.com/cocopon/tweakpane) — real-time parameter tuning
 
 **Audio**
-- [Librosa](https://github.com/librosa/librosa) — deteksi beat; pukulan di video disinkronkan ke ketukan musik (terverifikasi 172 BPM di soundtrack kami)
-- Detektor beat buatan sendiri pakai numpy/scipy (spectral flux + autokorelasi tempo)
+- [Librosa](https://github.com/librosa/librosa) — beat detection; hits in our videos are synced to the music's beat (verified at 172 BPM on our soundtrack)
+- A custom beat detector built with numpy/scipy (spectral flux + tempo autocorrelation)
 
-**Lainnya**
-- [Manim](https://github.com/ManimCommunity/manim) — animasi visualisasi
-- [Openverse](https://github.com/WordPress/openverse) — cari aset media bebas lisensi
-- Python & Node.js buat pipeline produksi harian
+**Others**
+- [Manim](https://github.com/ManimCommunity/manim) — visualization animation
+- [Openverse](https://github.com/WordPress/openverse) — openly licensed media assets
+- Python & Node.js for the daily production pipeline
 
-> Semua tools di atas open source. Prinsip gw: pelajari tekniknya, kolaborasikan ke pipeline sendiri, dan bikin karya original.
+> Every tool above is open source. My principle: learn the technique, blend it into my own pipeline, and create original work.
